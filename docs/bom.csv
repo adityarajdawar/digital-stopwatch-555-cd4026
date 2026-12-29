@@ -1,0 +1,12 @@
+S. No.,Component,Quantity,References,Function
+1,NE555P Timer IC,1,U1,Astable clock generator
+2,CD4026BE Counter/Decoder IC,2,U2 U3,Decade counter and 7-segment decoder (units and tens)
+3,FJ5161AH 0.56" 7-Segment Display (Common-Cathode),2,LED1 LED2,Units and tens numerical display
+4,68 kOhm Resistor,2,R1 R2,555 astable timing network
+5,10 kOhm Resistor,3,R3 R4 R5,STOP/START pull-up and RESET / DISPLAY ENABLE pull-down bias
+6,10 uF Capacitor,1,C4,555 main timing capacitor
+7,100 nF Capacitor,3,C1 C2 C3,Local IC supply decoupling
+8,10 nF Capacitor,1,C5,555 control-voltage (CONT) noise filtering
+9,Momentary Push-Button Switch (3x4x2.5),3,SW1 SW2 SW3,STOP/START, RESET, and DISPLAY ENABLE controls
+10,2-Pin Screw Terminal,1,J1,Power input (VBAT / GND)
+11,4 inch x 4 inch Single-Layer PCB,1,-,Manually etched circuit board
